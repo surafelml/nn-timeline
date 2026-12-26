@@ -78,18 +78,20 @@ book:
         - supp/classical_ml/02_svm_kernels.qmd
         - supp/classical_ml/03_trees_ensembles.qmd
         - supp/classical_ml/04_unsupervised.qmd
-    - part: "Supplementary (Transformer)"
+    - part: "Supplementary (Transformer Efficiency)"
       chapters:
         - supp/kv_cache.qmd
         - supp/efficient_attention.qmd
-        - landscape/transformer_era.qmd
-    - part: "Supplementary (RL & Agents)"
+    - part: "Supplementary (RL)"
       chapters:
         - supp/deep_rl.qmd
-    - part: "Future Outlook"
+    - part: "History"
       chapters:
         - future/02_roads_not_taken.qmd
-    - references.qmd
+    - part: "Reference"
+      chapters:
+        - landscape/transformer_era.qmd
+        - references.qmd
 
 bibliography: references.bib
 csl: sort-by-year.csl
