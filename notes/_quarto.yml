@@ -50,6 +50,11 @@ book:
         - supp/agents/01_rag.qmd
         - supp/agents/02_tool_use.qmd
         - future/01_reasoning.qmd
+    - part: "VI — Frontier (provisional)"
+      chapters:
+        - frontier/00_overview.qmd
+        - future/00_world_models.qmd
+        - supp/agents/03_multi_agent.qmd
     - part: "Supplementary (Mathematical)"
       chapters:
         - supp/00_prerequisites.qmd
@@ -81,10 +86,8 @@ book:
     - part: "Supplementary (RL & Agents)"
       chapters:
         - supp/deep_rl.qmd
-        - supp/agents/03_multi_agent.qmd
     - part: "Future Outlook"
       chapters:
-        - future/00_world_models.qmd
         - future/02_roads_not_taken.qmd
     - references.qmd
 

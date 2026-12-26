@@ -1,7 +1,14 @@
 ---
 title: "Multi-Agent Systems"
 format: html
+stage: frontier
+staged: 2026-12-26
 ---
+
+::: {.callout-important title="Provisional"}
+This note sits in the **Frontier** part: the ideas are not yet settled enough for a main era. It may be promoted, revised, or retired to *Roads Not Taken* at the next quarterly review.
+:::
+
 
 <!-- Supp: Agents track. Orchestration, debate, specialization. -->
 

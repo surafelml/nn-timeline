@@ -1,0 +1,36 @@
+---
+title: "Frontier (provisional)"
+last-reviewed: 2026-12-26
+stage: frontier
+---
+
+::: {.callout-note title="Based on public information"}
+Everything in this part is drawn from the public record: papers, technical reports, model
+cards, and open weights. Closed labs may be using different or undisclosed approaches, so a
+claim like "now the production default" describes what is publicly documented, not the
+whole field.
+:::
+
+::: {.callout-warning title="PENDING — author draft"}
+Intro to the Frontier part: why it exists, how it differs from the main eras, and how a
+reader should treat a provisional note.
+:::
+
+## How a note gets here, and how it leaves
+
+New architecture work enters as a row in the project tracker and must pass five gates —
+**recency**, **lineage fit** (it answers a "why did X supersede Y" question), **delta**
+beyond existing notes, **stability/adoption**, and **credibility** (primary source,
+verified). Only then does it become a provisional note in this part.
+
+At each quarterly review, every provisional note is either **promoted** into a main era
+(gaining a code ticket if it is in core scope) or **retired** to *Roads Not Taken*, the
+book's record of ideas that were displaced.
+
+## Staged now
+
+| Note | Staged | Candidate destination |
+|---|---|---|
+| [World Models and JEPA](../future/00_world_models.qmd) | 2026-12-26 | Beyond the Transformer, or Roads Not Taken |
+| [Multi-agent systems](../supp/agents/03_multi_agent.qmd) | 2026-12-26 | Agentic Systems |
+| PENDING | — | ranked frontier candidates (tracker) |
