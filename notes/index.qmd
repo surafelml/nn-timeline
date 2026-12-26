@@ -201,5 +201,5 @@ and dynamic:
 ## Project
 
 - Source: [github.com/surafelml/nn-timeline](https://github.com/surafelml/nn-timeline)
-- Install: `pip install nn-timeline`
+- Install (not yet on PyPI): `pip install git+https://github.com/surafelml/nn-timeline.git`
 - Contributors: welcome — please reach out to the author.
