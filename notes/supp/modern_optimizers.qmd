@@ -101,3 +101,12 @@ every scaling and language-model chapter.
 ← Back to: [Optimization — GD, SGD, Momentum](../00_foundations/06_optimization.qmd) ·
 Used in: [Scaling Laws](../02_transformer/06_scaling_laws.qmd),
 [Language Models](../02_transformer/08_language_models.qmd)
+
+## Muon: orthogonalized momentum {#sec-muon}
+
+::: {.callout-warning title="PENDING — author draft"}
+Newton–Schulz orthogonalization of the momentum update for weight matrices; adopted at frontier scale (DeepSeek-V4, Kimi K2, Megatron Core). Where it sits relative to Adam/AdamW above.
+
+Frontier ID F-04 (ranked P0, 2026-12-26).
+:::
+

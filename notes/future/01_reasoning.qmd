@@ -95,6 +95,14 @@ cost of a sparser signal: a wrong reasoning path can still land on a
 correct final answer, and the reward alone cannot distinguish sound
 reasoning from a lucky guess.
 
+### GRPO: critic-free outcome-reward RL {#sec-grpo}
+
+::: {.callout-warning title="PENDING — author draft"}
+Group-relative advantage estimation without a value model — the training recipe behind DeepSeek-R1 and now standard in TRL/verl/OpenRLHF.
+
+Frontier ID G-02 (ranked P0, 2026-12-26).
+:::
+
 ### What to observe
 
 - Test-time and train-time compute are independent levers [@snell2024scaling].

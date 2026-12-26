@@ -123,6 +123,14 @@ hybrids, not pure SSMs, are the practical frontier.
   [Research Landscape](../landscape/transformer_era.qmd).
 :::
 
+### Hybrid linear attention: the production default {#sec-hybrid-linear}
+
+::: {.callout-warning title="PENDING — author draft"}
+Interleaving linear-attention/SSM layers with a few full-attention layers (e.g. 3:1 to 7:1) became the shipped default in open-weight models through 2026 — why the ratio works, what full attention is still needed for, and the public-record caveat.
+
+Frontier ID F-01 (ranked P0, 2026-12-26).
+:::
+
 ### Minimal sketch
 
 A linear SSM run as a recurrence — constant memory, one state vector.
