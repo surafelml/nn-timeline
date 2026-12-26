@@ -1,6 +1,7 @@
 ---
 title: "Modern Activations: ReLU, GELU, SiLU, SwiGLU"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 ← Back to: [Activations & Non-linearity](../00_foundations/03_activations.qmd)

@@ -1,6 +1,7 @@
 ---
 title: "BERT & GPT"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.archs.tnn.BERT, GPT -->
@@ -16,6 +17,8 @@ prediction**, and increasingly used *without* fine-tuning via in-context
 learning. Both rest on **subword tokenisation** — the unglamorous layer that
 turns text into the integer sequences everything else operates on.
 :::
+
+*Code:* `nn_timeline.archs.tnn.BERT, GPT` — **planned**
 
 **Depends on:** [The Transformer](02_transformer.qmd) · [Positional Encoding](03_positional_encoding.qmd)
 

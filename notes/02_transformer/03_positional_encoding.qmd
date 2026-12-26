@@ -1,6 +1,7 @@
 ---
 title: "Positional Encoding"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.layers.embeddings.SinusoidalPE, RoPE -->
@@ -18,6 +19,8 @@ $$\langle R_m q,\; R_n k \rangle = g(q, k, m-n).$$
 This relative-position property is why RoPE generalises to longer contexts and
 now dominates.
 :::
+
+*Code:* `nn_timeline.layers.embeddings.SinusoidalPE, RoPE` — **planned**
 
 **Depends on:** [The Transformer](02_transformer.qmd)
 

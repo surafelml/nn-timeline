@@ -1,6 +1,7 @@
 ---
 title: "Self-Attention & Multi-Head Attention"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.layers.attention.MultiHeadAttention -->
@@ -17,6 +18,8 @@ $$\text{Attention}(Q,K,V) = \operatorname{softmax}\!\left(\frac{QK^\top}{\sqrt{d
 and concatenates them. **Vaswani et al.** (2017) showed this single mechanism
 can replace recurrence entirely — the foundation of every Transformer.
 :::
+
+*Code:* `nn_timeline.layers.attention.MultiHeadAttention` — **planned**
 
 **Depends on:** [Additive and Multiplicative Attention](../01_rnn/05_attention.qmd)
 

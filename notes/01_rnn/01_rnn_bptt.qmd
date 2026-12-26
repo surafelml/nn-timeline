@@ -1,6 +1,7 @@
 ---
 title: "Vanilla RNN & BPTT"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.layers.recurrent.RNNCell -->
@@ -16,6 +17,8 @@ by **BPTT** unrolls the network across $T$ steps and runs standard backprop
 which collapses toward zero. That is not a bug in the algorithm; it is a
 structural limit of the architecture.
 :::
+
+*Code:* `nn_timeline.layers.recurrent.RNNCell` — **implemented**
 
 **Depends on:** [Word Embeddings](00_embeddings.qmd)
 

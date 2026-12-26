@@ -1,6 +1,7 @@
 ---
 title: "Retrieval-Augmented Generation (RAG)"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Supp: Agents track. System-level pattern, not model-specific. -->

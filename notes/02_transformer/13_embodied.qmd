@@ -1,6 +1,7 @@
 ---
 title: "Embodied AI & Vision-Language-Action Models"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Next: (end of Transformer Era) -->
@@ -164,6 +165,14 @@ a Llama-2 backbone with a vision encoder, fine-tuned on a large open
 cross-embodiment robot dataset. It demonstrates that the VLA recipe is
 reproducible outside closed labs and generalizes across different robot
 hardware ("embodiments") without redesigning the architecture per robot.
+
+### Flow-matching action heads {#sec-fm-actions}
+
+::: {.callout-warning title="PENDING — author draft"}
+Continuous action generation via flow matching (π0/π0.5, GR00T, Gemini Robotics) replacing discrete action tokens. Depends on @sec-flow-matching.
+
+Frontier ID F-09 (ranked P1, 2026-12-26).
+:::
 
 ### Sim-to-real and data challenges
 

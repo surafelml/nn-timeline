@@ -1,6 +1,7 @@
 ---
 title: "KV-Cache: Autoregressive Inference Efficiency"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 ← Back to: [BERT & GPT](../02_transformer/04_bert_gpt.qmd)
@@ -16,6 +17,8 @@ length. Its memory cost — batch × layers × heads × seq × $d_k$ — then be
 the inference bottleneck, which **MQA**, **GQA**, and **MLA** attack by
 shrinking the K/V footprint.
 :::
+
+*Code:* `nn_timeline.generate.kv_cache` — **planned**
 
 ## Why decoding recomputes
 

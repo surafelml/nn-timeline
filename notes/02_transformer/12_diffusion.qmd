@@ -1,6 +1,7 @@
 ---
 title: "Diffusion Transformers"
 format: html
+last-reviewed: 2026-07-11
 ---
 
 <!-- Next: 13_embodied.qmd -->
@@ -90,6 +91,14 @@ keep the process stochastic (this is what makes repeated generations from
 the same starting noise still vary slightly). After $T$ such steps,
 $\mathbf{x}_0$ is a sample from the learned data distribution. This
 multi-step loop, not a single forward pass, is diffusion's main cost.
+
+### Flow matching and rectified flow {#sec-flow-matching}
+
+::: {.callout-warning title="PENDING — author draft"}
+The successor objective to noise prediction: learn a velocity field along straight paths from noise to data. Now the default in SD3/FLUX and behind robot action heads — the book currently never mentions it.
+
+Frontier ID G-01 (ranked P0, 2026-12-26).
+:::
 
 ### The Diffusion Transformer block (DiT)
 

@@ -1,6 +1,7 @@
 ---
 title: "Normalization: BatchNorm to RMSNorm"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Supp: Training Techniques. The why-normalize story + the lineage. -->

@@ -1,6 +1,7 @@
 ---
 title: "The Transformer"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.archs.tnn.Transformer -->
@@ -18,6 +19,8 @@ applied first to attention, then to the FFN. **Vaswani et al.** (2017) showed
 this stack — no recurrence, no convolution — sets a new state of the art on
 translation while training in a fraction of the time.
 :::
+
+*Code:* `nn_timeline.archs.tnn.Transformer` — **planned**
 
 **Depends on:** [Self-Attention & Multi-Head Attention](01_self_attention.qmd)
 

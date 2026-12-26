@@ -1,6 +1,7 @@
 ---
 title: "Mixture of Experts"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.layers.moe.SparseMoE, TopKRouter -->
@@ -17,6 +18,8 @@ $$y = \sum_{i \in \text{top-}k} g_i(x)\, E_i(x).$$
 **Mixtral 8×7B** and **DeepSeek-V3** show this delivers the quality of a much
 larger dense model at a fraction of the inference compute.
 :::
+
+*Code:* `nn_timeline.layers.moe.SparseMoE, TopKRouter` — **planned**
 
 **Depends on:** [Scaling Laws & Emergence](06_scaling_laws.qmd)
 

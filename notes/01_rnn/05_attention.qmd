@@ -1,6 +1,7 @@
 ---
 title: "Additive and Multiplicative Attention"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.layers.attention.AdditiveAttention, DotProductAttention -->
@@ -18,6 +19,8 @@ The dot product, scaled by $1/\sqrt{d_k}$, is exactly the Transformer's
 attention mechanism — applied here to encoder-decoder pairs, applied there
 to every position in a sequence attending to itself.
 :::
+
+*Code:* `nn_timeline.layers.attention.AdditiveAttention, DotProductAttention` — **planned**
 
 **Depends on:** [Seq2Seq RNN Encoder-Decoder](03_seq2seq.qmd)
 

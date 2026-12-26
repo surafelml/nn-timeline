@@ -1,6 +1,7 @@
 ---
 title: "CNN Vision Lineage: LeNet to ResNet"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Supp: closes the vision-CNN gap. Linked from convseq2seq + transformer (ResNet residual). -->

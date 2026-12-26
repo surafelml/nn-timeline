@@ -1,6 +1,7 @@
 ---
 title: "Seq2Seq RNN Encoder-Decoder"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.archs.rnn.Seq2SeqRNN -->
@@ -16,6 +17,8 @@ system competitive with phrase-based pipelines. The fixed context vector
 is both the architecture's breakthrough and its bottleneck — the problem
 attention was built to solve.
 :::
+
+*Code:* `nn_timeline.archs.rnn.Seq2SeqRNN` — **planned**
 
 **Depends on:** [LSTM & GRU](02_lstm_gru.qmd)
 

@@ -1,6 +1,7 @@
 ---
 title: "Word Embeddings: From One-Hot to Distributed Representations"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.layers.embeddings -->
@@ -16,6 +17,8 @@ representations in 1986; **Mikolov**'s **Word2Vec** (2013) made them practical
 at scale. Every RNN and Transformer in this timeline takes embeddings as
 input.
 :::
+
+*Code:* `nn_timeline.layers.embeddings` — **planned**
 
 **Depends on:** [MLP & Backpropagation](../00_foundations/04_mlp_backprop.qmd)
 

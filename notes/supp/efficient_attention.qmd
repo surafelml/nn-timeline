@@ -1,6 +1,7 @@
 ---
 title: "Efficient Attention: FlashAttention, Sparse, Linear"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Supp: Transformer. Sits beside kv_cache. -->
@@ -129,6 +130,14 @@ for n in [512, 4096, 32768]:
     d = 64
     print(f"n={n}: exact={exact_attention_cost(n,d):,}  linear={linear_attention_cost(n,d):,}")
 ```
+
+### Learned sparse attention: DeepSeek Sparse Attention {#sec-dsa}
+
+::: {.callout-warning title="PENDING — author draft"}
+A lightweight indexer selects which keys each query attends to — learned sparsity, unlike the fixed patterns above. Shipped in DeepSeek V3.2 and GLM-5.
+
+Frontier ID F-03 (ranked P0, 2026-12-26).
+:::
 
 ### What to observe
 

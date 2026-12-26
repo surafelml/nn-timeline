@@ -5,6 +5,7 @@ format: html
 ---
 
 ::: {.callout-note title="Update log" icon="false"}
+**2026-12-26** — Restructured into six parts (Beyond the Transformer, Agentic Systems, Frontier (provisional) added); code-status line and `last-reviewed` on every note; install line fixed.
 **2026-07-11** — Transformer era extended with diffusion and embodied AI chapters. Supplementary tracks added: CNN vision lineage, generative models, normalization, regularization, self-supervised learning, deep RL, efficient attention, agents (RAG, tool use, multi-agent).
 **2026-06-21** — Transformer era complete (12 chapters). Supplementary tracks added: modern activations, optimizers, KV-cache, classical ML.
 **2026-06-14** — RNN era complete (6 chapters).

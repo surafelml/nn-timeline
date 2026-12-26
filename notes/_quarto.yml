@@ -9,7 +9,7 @@ book:
   repo-url: https://github.com/surafelml/nn-timeline
   chapters:
     - index.qmd
-    - part: "Foundations"
+    - part: "I — Foundations"
       chapters:
         - 00_foundations/00_historical.qmd
         - 00_foundations/01_artificial_neuron.qmd
@@ -18,7 +18,7 @@ book:
         - 00_foundations/04_mlp_backprop.qmd
         - 00_foundations/05_gradient_flow.qmd
         - 00_foundations/06_optimization.qmd
-    - part: "RNN & CNN Era"
+    - part: "II — RNN & CNN Era"
       chapters:
         - 01_rnn/00_embeddings.qmd
         - 01_rnn/01_rnn_bptt.qmd
@@ -26,7 +26,7 @@ book:
         - 01_rnn/03_seq2seq.qmd
         - 01_rnn/04_convseq2seq.qmd
         - 01_rnn/05_attention.qmd
-    - part: "Transformer Era"
+    - part: "III — Transformer Era"
       chapters:
         - 02_transformer/00_landscape.qmd
         - 02_transformer/01_self_attention.qmd
@@ -38,10 +38,23 @@ book:
         - 02_transformer/07_alignment.qmd
         - 02_transformer/08_language_models.qmd
         - 02_transformer/09_moe.qmd
+    - part: "IV — Beyond the Transformer"
+      chapters:
         - 02_transformer/10_beyond_transformers.qmd
         - 02_transformer/11_multimodal.qmd
         - 02_transformer/12_diffusion.qmd
         - 02_transformer/13_embodied.qmd
+    - part: "V — Agentic Systems"
+      chapters:
+        - supp/agents/00_overview.qmd
+        - supp/agents/01_rag.qmd
+        - supp/agents/02_tool_use.qmd
+        - future/01_reasoning.qmd
+    - part: "VI — Frontier (provisional)"
+      chapters:
+        - frontier/00_overview.qmd
+        - future/00_world_models.qmd
+        - supp/agents/03_multi_agent.qmd
     - part: "Supplementary (Mathematical)"
       chapters:
         - supp/00_prerequisites.qmd
@@ -65,24 +78,20 @@ book:
         - supp/classical_ml/02_svm_kernels.qmd
         - supp/classical_ml/03_trees_ensembles.qmd
         - supp/classical_ml/04_unsupervised.qmd
-    - part: "Supplementary (Transformer)"
+    - part: "Supplementary (Transformer Efficiency)"
       chapters:
         - supp/kv_cache.qmd
         - supp/efficient_attention.qmd
-        - landscape/transformer_era.qmd
-    - part: "Supplementary (RL & Agents)"
+    - part: "Supplementary (RL)"
       chapters:
         - supp/deep_rl.qmd
-        - supp/agents/00_overview.qmd
-        - supp/agents/01_rag.qmd
-        - supp/agents/02_tool_use.qmd
-        - supp/agents/03_multi_agent.qmd
-    - part: "Future Outlook"
+    - part: "History"
       chapters:
-        - future/00_world_models.qmd
-        - future/01_reasoning.qmd
         - future/02_roads_not_taken.qmd
-    - references.qmd
+    - part: "Reference"
+      chapters:
+        - landscape/transformer_era.qmd
+        - references.qmd
 
 bibliography: references.bib
 csl: sort-by-year.csl

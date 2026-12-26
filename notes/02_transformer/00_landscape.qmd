@@ -3,6 +3,7 @@ title: "The Transformer Era: A Map"
 format:
   html:
     page-layout: full
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: none — orientation chapter -->
