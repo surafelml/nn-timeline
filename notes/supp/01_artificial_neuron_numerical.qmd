@@ -1,6 +1,7 @@
 ---
 title: "Numerical walkthrough: perceptron updates on AND and XOR"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 ← Back to: [The Artificial Neuron](../00_foundations/01_artificial_neuron.qmd)

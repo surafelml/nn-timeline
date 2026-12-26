@@ -1,6 +1,7 @@
 ---
 title: "Seq2Seq RNN Encoder-Decoder"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.archs.rnn.Seq2SeqRNN -->

@@ -4,6 +4,7 @@ format:
   html:
     page-layout: full
     toc: false
+last-reviewed: 2026-08-06
 ---
 
 ← Back to: [The Transformer Era — A Map](../02_transformer/00_landscape.qmd)

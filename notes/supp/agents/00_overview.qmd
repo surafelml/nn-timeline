@@ -1,6 +1,7 @@
 ---
 title: "Agent Architectures Overview"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Supp: Agents track. Architecture-agnostic framing. -->

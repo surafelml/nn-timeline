@@ -1,6 +1,7 @@
 ---
 title: "Tool Use & Function Calling"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Supp: Agents track. ReAct, function calling, code execution. -->

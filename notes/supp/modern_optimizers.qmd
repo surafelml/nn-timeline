@@ -1,6 +1,7 @@
 ---
 title: "Adaptive Optimizers: Adam & AdamW"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 ← Back to: [Optimization — GD, SGD, Momentum](../00_foundations/06_optimization.qmd)

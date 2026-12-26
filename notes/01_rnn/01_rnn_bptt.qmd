@@ -1,6 +1,7 @@
 ---
 title: "Vanilla RNN & BPTT"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.layers.recurrent.RNNCell -->

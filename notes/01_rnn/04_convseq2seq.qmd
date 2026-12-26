@@ -1,6 +1,7 @@
 ---
 title: "Convolutional Seq2Seq: CNNs for Sequence Modeling"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.archs.rnn (ConvSeq2Seq — planned) -->

@@ -1,6 +1,7 @@
 ---
 title: "Output Layer & Decoding"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.generate.decoding -->

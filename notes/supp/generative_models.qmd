@@ -1,6 +1,7 @@
 ---
 title: "Generative Models: Autoencoders to Diffusion"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Supp: lineage feeding 12_diffusion. AE → VAE → GAN → flows → diffusion. -->

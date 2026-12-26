@@ -1,6 +1,7 @@
 ---
 title: "Efficient Attention: FlashAttention, Sparse, Linear"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Supp: Transformer. Sits beside kv_cache. -->

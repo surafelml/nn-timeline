@@ -1,6 +1,7 @@
 ---
 title: "Numerical walkthrough: backprop by hand on a 2-2-1 net"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 ← Back to: [MLP & Backpropagation](../00_foundations/04_mlp_backprop.qmd)

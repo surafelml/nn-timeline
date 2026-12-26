@@ -1,6 +1,7 @@
 ---
 title: "Self-Supervised & Contrastive Learning"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Supp: Vision & Generative. Bridges word2vec (text SSL) ↔ CLIP (cross-modal). -->

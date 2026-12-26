@@ -1,6 +1,7 @@
 ---
 title: "Regularization: Dropout, Weight Decay, Augmentation"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Supp: Training Techniques. Generalization toolkit. -->

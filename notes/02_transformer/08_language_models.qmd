@@ -1,6 +1,7 @@
 ---
 title: "Language Models: The Lineage"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: none — synthesis chapter; per-model catalog lives in the landscape page. -->

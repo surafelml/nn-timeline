@@ -1,6 +1,7 @@
 ---
 title: "Activations & Non-linearity"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: notes-only — no arch code, see notes/01_rnn for first implementation -->

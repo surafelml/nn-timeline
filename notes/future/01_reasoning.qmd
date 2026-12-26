@@ -1,6 +1,7 @@
 ---
 title: "Reasoning and Test-Time Compute"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Future Outlook. o1-style reasoning, deliberate/system-2. -->

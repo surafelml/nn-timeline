@@ -1,6 +1,7 @@
 ---
 title: "Mixture of Experts"
 format: html
+last-reviewed: 2026-07-12
 ---
 
 <!-- Code: nn_timeline.layers.moe.SparseMoE, TopKRouter -->
