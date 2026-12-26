@@ -14,7 +14,8 @@
 
 | Date | Status |
 |---|---|
-| 2026-05-31 | **Foundations complete** — all 7 notes published (MP neuron → optimization). RNN and Transformer chapters: stubs live, drafts in progress. |
+| 2026-08-06 | **Notes v01 complete** — Foundations (7 ch), RNN & CNN Era (6 ch), Transformer Era (14 ch incl. diffusion and embodied), plus five supplementary tracks (Mathematical, Training Techniques, Vision & Generative, Classical ML, RL & Agents, Future Outlook). Book live at the link above. `RNNCell`/`LSTMCell`/`GRUCell` landed in the package with tests; the rest of the layer/training code is still pending. |
+| 2026-05-31 | Foundations complete — all 7 notes published (MP neuron → optimization). RNN and Transformer chapters: stubs live, drafts in progress. |
 | 2026-05-14 | Initial release — package skeleton, CI, notes infrastructure. |
 
 ---
@@ -42,8 +43,8 @@ nn_timeline/        # installable package (implementations follow notes)
   metrics/          # BLEU, chrF, Perplexity
 notes/              # Quarto .qmd — science notes, one concept per file
   00_foundations/   # complete: 7 notes, 1958–1991
-  01_rnn/           # in progress
-  02_transformer/   # in progress
+  01_rnn/           # complete: 6 notes
+  02_transformer/   # complete: 14 notes, incl. diffusion and embodied
 tests/              # pytest suite, TDD red→green
 ```
 
@@ -51,7 +52,7 @@ tests/              # pytest suite, TDD red→green
 
 Notes live at [surafelml.github.io/nn-timeline](https://surafelml.github.io/nn-timeline).
 
-Foundations chapters are available now. RNN and Transformer chapters are being added on a rolling basis.
+Foundations, RNN era, and Transformer era chapters are all live, plus five supplementary tracks (see Updates above).
 
 ## Ecosystem
 
