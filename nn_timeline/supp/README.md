@@ -24,6 +24,7 @@ implementation (green), then a Science/Engineering audit pass, per A2
 before being marked done.
 
 **Note:** `layers/norm/{layer_norm,rms_norm}.py` and
-`layers/ffn/swiglu.py` already exist in **core** (T1.2, T1.3) — modern
+`layers/ffn/swiglu.py` are planned for **core** (T1.2, T1.3, still pending — only the
+`__init__.py` scaffolds exist as of 2026-12-26) — modern
 activations/optimizers/normalization here cover only what core does not
 (BatchNorm, GroupNorm, Adam/AdamW, GELU/SiLU as standalone functions).
