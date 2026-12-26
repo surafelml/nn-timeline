@@ -18,6 +18,8 @@ at scale. Every RNN and Transformer in this timeline takes embeddings as
 input.
 :::
 
+*Code:* `nn_timeline.layers.embeddings` — **planned**
+
 **Depends on:** [MLP & Backpropagation](../00_foundations/04_mlp_backprop.qmd)
 
 ## Why this matters

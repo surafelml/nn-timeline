@@ -20,6 +20,8 @@ per-step distributions into a sequence — greedy, beam search, or sampling
 whether output is accurate, diverse, or degenerate.
 :::
 
+*Code:* `nn_timeline.generate.decoding` — **planned**
+
 **Depends on:** [BERT & GPT](04_bert_gpt.qmd) · [Information Theory](../00_foundations/02_information_theory.qmd)
 
 ## Why this matters

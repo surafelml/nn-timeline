@@ -20,6 +20,8 @@ They rival Transformers on language while scaling linearly — though attention
 still wins at in-context recall.
 :::
 
+*Code:* `nn_timeline.layers.ssm.SelectiveSSM, MambaBlock` — **planned**
+
 **Depends on:** [Self-Attention & Multi-Head Attention](01_self_attention.qmd)
 
 ## Why this matters

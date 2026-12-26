@@ -20,6 +20,8 @@ This relative-position property is why RoPE generalises to longer contexts and
 now dominates.
 :::
 
+*Code:* `nn_timeline.layers.embeddings.SinusoidalPE, RoPE` — **planned**
+
 **Depends on:** [The Transformer](02_transformer.qmd)
 
 ## Why this matters

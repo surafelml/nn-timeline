@@ -20,6 +20,8 @@ attention mechanism — applied here to encoder-decoder pairs, applied there
 to every position in a sequence attending to itself.
 :::
 
+*Code:* `nn_timeline.layers.attention.AdditiveAttention, DotProductAttention` — **planned**
+
 **Depends on:** [Seq2Seq RNN Encoder-Decoder](03_seq2seq.qmd)
 
 ## Why this matters

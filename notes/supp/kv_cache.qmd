@@ -18,6 +18,8 @@ the inference bottleneck, which **MQA**, **GQA**, and **MLA** attack by
 shrinking the K/V footprint.
 :::
 
+*Code:* `nn_timeline.generate.kv_cache` — **planned**
+
 ## Why decoding recomputes
 
 In [autoregressive decoding](../02_transformer/05_decoding.qmd) the model

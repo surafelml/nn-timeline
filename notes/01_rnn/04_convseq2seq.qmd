@@ -17,6 +17,8 @@ bottleneck of the RNN is gone. ConvSeq2Seq beat RNN Seq2Seq on WMT14
 en→de. Three months later, Vaswani et al. published the Transformer.
 :::
 
+*Code:* `nn_timeline.archs.rnn` — **planned**
+
 **Depends on:** [Seq2Seq RNN Encoder-Decoder](03_seq2seq.qmd)
 
 ## Why this matters

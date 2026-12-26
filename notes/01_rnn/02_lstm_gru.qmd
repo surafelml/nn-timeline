@@ -18,6 +18,8 @@ decades, powering speech recognition, translation, and language modeling
 until the Transformer.
 :::
 
+*Code:* `nn_timeline.layers.recurrent.LSTMCell, GRUCell` — **implemented**
+
 **Depends on:** [Vanilla RNN & BPTT](01_rnn_bptt.qmd)
 
 ## Why this matters

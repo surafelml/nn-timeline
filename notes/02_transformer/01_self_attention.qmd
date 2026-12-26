@@ -19,6 +19,8 @@ and concatenates them. **Vaswani et al.** (2017) showed this single mechanism
 can replace recurrence entirely — the foundation of every Transformer.
 :::
 
+*Code:* `nn_timeline.layers.attention.MultiHeadAttention` — **planned**
+
 **Depends on:** [Additive and Multiplicative Attention](../01_rnn/05_attention.qmd)
 
 ## Why this matters

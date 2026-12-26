@@ -19,6 +19,8 @@ $$y = \sum_{i \in \text{top-}k} g_i(x)\, E_i(x).$$
 larger dense model at a fraction of the inference compute.
 :::
 
+*Code:* `nn_timeline.layers.moe.SparseMoE, TopKRouter` — **planned**
+
 **Depends on:** [Scaling Laws & Emergence](06_scaling_laws.qmd)
 
 ## Why this matters

@@ -17,6 +17,8 @@ features into a frozen LLM's token stream so one decoder reasons over both. The
 recipe is always the same: *tokenise the modality, feed the same Transformer.*
 :::
 
+*Code:* `nn_timeline.archs.multimodal.VisionLanguageModel` — **planned**
+
 **Depends on:** [BERT & GPT](04_bert_gpt.qmd)
 
 ## Why this matters

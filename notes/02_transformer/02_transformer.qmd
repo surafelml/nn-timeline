@@ -20,6 +20,8 @@ this stack — no recurrence, no convolution — sets a new state of the art on
 translation while training in a fraction of the time.
 :::
 
+*Code:* `nn_timeline.archs.tnn.Transformer` — **planned**
+
 **Depends on:** [Self-Attention & Multi-Head Attention](01_self_attention.qmd)
 
 ## Why this matters

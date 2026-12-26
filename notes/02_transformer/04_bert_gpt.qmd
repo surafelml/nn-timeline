@@ -18,6 +18,8 @@ learning. Both rest on **subword tokenisation** — the unglamorous layer that
 turns text into the integer sequences everything else operates on.
 :::
 
+*Code:* `nn_timeline.archs.tnn.BERT, GPT` — **planned**
+
 **Depends on:** [The Transformer](02_transformer.qmd) · [Positional Encoding](03_positional_encoding.qmd)
 
 ## Why this matters
