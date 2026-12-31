@@ -126,9 +126,47 @@ hybrids, not pure SSMs, are the practical frontier.
 ### Hybrid linear attention: the production default {#sec-hybrid-linear}
 
 ::: {.callout-warning title="PENDING — author draft"}
-Interleaving linear-attention/SSM layers with a few full-attention layers (e.g. 3:1 to 7:1) became the shipped default in open-weight models through 2026 — why the ratio works, what full attention is still needed for, and the public-record caveat.
+Lead paragraph: interleaving linear-attention/SSM layers with a few full-attention layers (e.g. 3:1 to 7:1) became the shipped default in open-weight models through 2026.
 
 Frontier ID F-01 (ranked P0, 2026-12-26).
+:::
+
+#### The linear mixers: Mamba-2 and Gated DeltaNet
+
+::: {.callout-warning title="PENDING — author draft"}
+The two linear layers the hybrids are built from: Mamba-2's state-space duality, and Gated DeltaNet's gated delta-rule update. Connects back to the selectivity section above.
+
+Sources: [@dao2024mamba2; @yang2025gateddeltanet]
+:::
+
+#### The layer ratio: why a few full-attention layers suffice
+
+::: {.callout-warning title="PENDING — author draft"}
+What the linear layers carry (local and compressed long-range state) versus what full attention is still needed for (exact recall over the context), and the shipped ratios.
+
+Sources: Kimi Linear, KDA + MLA ([arXiv:2510.26692](https://arxiv.org/abs/2510.26692)); Ling-2.5-1T, 1:7 MLA to Lightning linear ([model card](https://huggingface.co/inclusionAI/Ling-2.5-1T))
+:::
+
+#### Converting a Transformer into a hybrid
+
+::: {.callout-warning title="PENDING — author draft"}
+Distilling a pretrained Transformer into a hybrid instead of training from scratch, and per-chunk dynamic mixing.
+
+Sources: [@chen2026halo; @chen2026hla]
+:::
+
+#### The production record
+
+::: {.callout-warning title="PENDING — author draft"}
+A short table of which open-weight families ship which hybrid: Qwen3-Next / Qwen3.5 (Gated DeltaNet), Kimi Linear (KDA), Ling-2.5-1T (Lightning linear + MLA), and NVIDIA Nemotron 3 (Mamba-2 + MoE). Gated attention in the full-attention layers (Qwen, NeurIPS 2025) is a related watch item.
+
+Sources: Nemotron 3 ([arXiv:2512.20856](https://arxiv.org/abs/2512.20856)); model cards: [Qwen3-Next](https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct), [Kimi Linear](https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct), [Ling-2.5-1T](https://huggingface.co/inclusionAI/Ling-2.5-1T)
+:::
+
+#### Public-record caveat
+
+::: {.callout-warning title="PENDING — author draft"}
+These are open-weight releases. Closed labs may use other or undisclosed architectures; see the [Frontier overview](../frontier/00_overview.qmd).
 :::
 
 ### Minimal sketch
